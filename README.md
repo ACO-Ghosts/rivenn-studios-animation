@@ -21,8 +21,8 @@ This private repository is the Rivenn animation crew's complete handoff: the **c
 
 ## Large files
 
-- The example MP4 (`02_example/the-bridge-that-fell-for-a-song-animated-no-narration.mp4`, 121 MB) is tracked with **Git LFS**. If you clone without Git LFS, run `git lfs install` then `git lfs pull`, or download it from the repository's **Releases** page.
-- The crew handoff ZIP is on the **[latest Release](https://github.com/ACO-Ghosts/rivenn-studios-animation/releases/latest)** — it is an asset, not committed to Git.
+- The example MP4 (`02_example/the-bridge-that-fell-for-a-song-animated-no-narration.mp4`, 121 MB) is tracked with **Git LFS**. If you clone without Git LFS, run `git lfs install` then `git lfs pull`. Direct download: [example MP4](https://media.githubusercontent.com/media/ACO-Ghosts/rivenn-studios-animation/main/02_example/the-bridge-that-fell-for-a-song-animated-no-narration.mp4).
+- The crew handoff ZIP is on the **[latest Release](https://github.com/ACO-Ghosts/rivenn-studios-animation/releases/latest)** — it contains the skill, docs, brand pack and templates. It does **not** duplicate the 121 MB MP4; get that with the link above or `git lfs pull`.
 
 ## Private style-study references
 
