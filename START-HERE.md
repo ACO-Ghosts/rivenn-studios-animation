@@ -6,12 +6,12 @@ This folder contains everything the animation crew needs to install the skill, s
 
 | Folder | What it is |
 |---|---|
-| `01_skill/cartoon-3d-short/` | The installable **cartoon-3d-short** skill: SKILL.md, setup script, starter project, production protocol, onboarding guide and templates. Private style-study media is not included in this repo (see `references/README.md`). |
+| `01_skill/cartoon-3d-short/` | The installable **cartoon-3d-short** skill: SKILL.md, setup script, starter project, production protocol, onboarding guide, templates and **Rivenn reference frames from our own example**. |
 | `02_example/` | The finished **The Bridge That Fell for a Song** example: animated MP4, poster, QA contact sheet and example notes |
 | `03_brand/` | Rivenn logo files, the white Rift R mark, avatar/lockups, in-world placement sheets and the full logo-pack zip |
 | `04_from_rivenn/` | A job-brief template, a narration handoff guide and a message you can copy to the crew |
 
-> **GitHub copy note:** the upstream skill's private `references/` style-study frames and contact sheets are intentionally omitted from this repository. A placeholder note is in `01_skill/cartoon-3d-short/references/README.md`.
+> **Reference pack:** `01_skill/cartoon-3d-short/references/` contains 16 labeled screenshots from our own animated example, a contact sheet and `RIVENN_LOOK_REFERENCE.md`. The upstream third-party study media is not included.
 
 ## 1. Install the skill and set up each PC
 
@@ -76,9 +76,9 @@ See [03_brand/BRAND-GUIDE.md](03_brand/BRAND-GUIDE.md), the logo sheet [03_brand
 - Do not overwrite an old version; keep v1, v2 … in `08_versions`.
 - No captions or labels unless Rivenn explicitly changes that rule.
 - The crew's operator signs `CONFIRMED - <name>` as the animator; Rivenn gives the story, narration, approvals and final sign-off.
-- The private style-study media is not included in this repository. If you have a local copy, never upload, publish or send it.
+- The Rivenn reference frames in `references/frames/` come from our own example and are safe to study. The upstream third-party study media is not included; never upload it here.
 - Never share a raw unapproved MP4 as the final delivery; share the approved production folder link or zip.
 
 ## 7. Copy-paste message for the crew
 
-> Hi team — this repo is your Rivenn Studios animation handoff. Start with `START-HERE.md`. Install the skill in `01_skill/cartoon-3d-short` using `SETUP.md`, then open a new chat and ask the AI to set up your animation workstation. Wait for **Welcome to Rivenn Studios → SETUP COMPLETE**. Watch the real animated example in `02_example` — that's the quality bar, not a slideshow. Read `AI_ANIMATION_ONBOARDING.md` and `PRODUCTION_PROTOCOL.md` before your first booking. I'll send the script and my raw narration file when the first job is ready. The private `references/` study material is not in this repo; if you get a local copy, do not upload or share it.
+> Hi team — this repo is your Rivenn Studios animation handoff. Start with `START-HERE.md`. Install the skill in `01_skill/cartoon-3d-short` using `SETUP.md`, then open a new chat and ask the AI to set up your animation workstation. Wait for **Welcome to Rivenn Studios → SETUP COMPLETE**. Watch the real animated example in `02_example` — that's the quality bar, not a slideshow. For style checks, use the 16 Rivenn reference frames and look notes in `01_skill/cartoon-3d-short/references/`. Read `AI_ANIMATION_ONBOARDING.md` and `PRODUCTION_PROTOCOL.md` before your first booking. I'll send the script and my raw narration file when the first job is ready.

@@ -14,7 +14,7 @@ This repository is the Rivenn animation crew's complete handoff: the **cartoon-3
 
 ## What is inside
 
-- `01_skill/cartoon-3d-short/` — installable skill, starter project, setup script, onboarding, production protocol and templates.
+- `01_skill/cartoon-3d-short/` — installable skill, starter project, setup script, onboarding, production protocol, templates and a **Rivenn reference-frame pack** made from our own example.
 - `02_example/` — the finished **The Bridge That Fell for a Song** animated example (67.5 s, 1080×1920, 30 fps, no narration), poster, QA sheet and QA JSON.
 - `03_brand/` — the white Rivenn Rift R logo files, avatars, lockups, in-world placement sheets and the full logo-pack zip.
 - `04_from_rivenn/` — the job-brief template, narration handoff guide and a message to send the crew.
@@ -24,9 +24,11 @@ This repository is the Rivenn animation crew's complete handoff: the **cartoon-3
 - The example MP4 (`02_example/the-bridge-that-fell-for-a-song-animated-no-narration.mp4`, 121 MB) is tracked with **Git LFS**. If you clone without Git LFS, run `git lfs install` then `git lfs pull`. Direct download: [example MP4](https://media.githubusercontent.com/media/ACO-Ghosts/rivenn-studios-animation/main/02_example/the-bridge-that-fell-for-a-song-animated-no-narration.mp4).
 - The crew handoff ZIP is on the **[latest Release](https://github.com/ACO-Ghosts/rivenn-studios-animation/releases/latest)** — it contains the skill, docs, brand pack and templates. It does **not** duplicate the 121 MB MP4; get that with the link above or `git lfs pull`.
 
-## Private style-study references
+## Reference frames
 
-The upstream `cartoon-3d-short` skill includes a `references/` folder of measured reports, reference frames and contact sheets. That is **private study material** and is intentionally **not included in this repository**. The skill's own rules, look values and production guidance remain in `SKILL.md`. See `01_skill/cartoon-3d-short/references/README.md`. Never add that private material to GitHub or share it publicly.
+`01_skill/cartoon-3d-short/references/` now contains a **Rivenn look reference pack** taken from our own animated example: 16 labeled 1080×1920 screenshots, a contact sheet and `RIVENN_LOOK_REFERENCE.md` with shot-by-shot notes. Use these with the look values in `SKILL.md`.
+
+The upstream skill's original third-party reference-channel study material is still intentionally **not included in this repository**; never upload it here. The Rivenn frames in this repo are from our own video and are safe to use for style guidance.
 
 ## Ownership and license
 

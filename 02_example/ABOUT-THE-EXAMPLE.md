@@ -29,6 +29,7 @@ This is the finished reference example for the `cartoon-3d-short` skill: a **rea
 - Missing optional Kenney GLBs cause harmless 404 warnings and omit a few secondary props. This is expected template fallback.
 - The example is for style and quality reference only. Do not copy its script, characters or shots into Rivenn's new videos.
 - The earlier captioned stills slideshow is **not** this example and is not included. A video is always the real animation.
+- For a frame-by-frame style reference extracted from this example, open `01_skill/cartoon-3d-short/references/` — 16 labeled screenshots, a contact sheet and `RIVENN_LOOK_REFERENCE.md`.
 
 ## QA
 
