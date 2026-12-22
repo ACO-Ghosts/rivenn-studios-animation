@@ -1,6 +1,6 @@
 # Rivenn Studios — Animation Crew Handoff
 
-This private repository is the Rivenn animation crew's complete handoff: the **cartoon-3d-short** skill, a real animated example, the Rivenn brand pack, and the booking/narration templates.
+This repository is the Rivenn animation crew's complete handoff: the **cartoon-3d-short** skill, a real animated example, the Rivenn brand pack, and the booking/narration templates.
 
 **Start with [START-HERE.md](START-HERE.md).**
 
